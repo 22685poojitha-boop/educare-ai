@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-12-07",
+    "category": "Scholarships",
+    "title": "SAMPLE: check the National Scholarship Portal for the current cycle",
+    "summary": "Replace this sample with verified notices. Scholarship notifications are published on the portal each academic year.",
+    "source": "https://scholarships.gov.in"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "Exams",
+    "title": "SAMPLE: check the SSC and UPSC notice boards",
+    "summary": "Replace this sample with verified exam notifications from the official commission websites.",
+    "source": "https://ssc.gov.in"
+  }
+]

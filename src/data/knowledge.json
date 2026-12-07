@@ -1,0 +1,115 @@
+[
+  {
+    "id": "edu-scholarships",
+    "module": "education",
+    "title": "Scholarships overview",
+    "keywords": ["scholarship", "scholarships", "financial aid", "fee waiver", "merit scholarship", "stipend"],
+    "answer": "Most central and state government scholarships for school and college students are applied for through the National Scholarship Portal (scholarships.gov.in). You register on the portal, fill in your personal, academic and bank details, upload the documents asked for, such as marksheets, an income certificate and a category certificate if applicable, and then track your application online. Eligibility rules such as the family income limit, minimum marks and category, along with application deadlines, change every year. Check the current notice on the official portal and on your state's scholarship department before you apply. Never pay anyone to process a government scholarship application.",
+    "sources": [{ "label": "National Scholarship Portal", "url": "https://scholarships.gov.in" }]
+  },
+  {
+    "id": "edu-exams",
+    "module": "education",
+    "title": "Government exam eligibility and syllabus",
+    "keywords": ["exam", "exams", "upsc", "ssc", "cgl", "notification", "syllabus", "age limit", "eligibility", "competitive exam", "civil services"],
+    "answer": "Eligibility, age limit, exam pattern, syllabus and fee for a government recruitment exam are all given in its official notification. For SSC exams such as CGL, the notification on ssc.gov.in lists the posts, age limits (which can differ by post, with relaxation for reserved categories as per government rules), education requirements and the tier-wise exam pattern. For UPSC Civil Services, the official notification is on upsc.gov.in. Age limits and syllabus details quoted on websites or by chatbots can be outdated, so treat the notification of the current exam cycle as the final source.",
+    "sources": [
+      { "label": "SSC", "url": "https://ssc.gov.in" },
+      { "label": "UPSC", "url": "https://upsc.gov.in" }
+    ]
+  },
+  {
+    "id": "edu-degree-choice",
+    "module": "education",
+    "title": "BCA vs B.Tech",
+    "keywords": ["bca", "btech", "b.tech", "b tech", "difference", "mca", "computer application"],
+    "answer": "BCA (Bachelor of Computer Applications) is usually a three-year program focused on applying computers. It covers programming, web development, databases, networking basics and business applications, with less emphasis on advanced mathematics and engineering. B.Tech in Computer Science is usually a four-year engineering program with stronger foundations in mathematics, algorithms, operating systems and core engineering. Both can lead to software development jobs. BCA graduates often go on to an MCA, while B.Tech graduates have more options in core engineering and research roles. Duration and syllabus differ by university, so check the college's official curriculum.",
+    "sources": [{ "label": "UGC", "url": "https://www.ugc.gov.in" }]
+  },
+  {
+    "id": "law-rti",
+    "module": "law",
+    "title": "Right to Information (RTI)",
+    "keywords": ["rti", "right to information", "public information", "government records", "file rti", "information from government"],
+    "answer": "Under the Right to Information Act, 2005, any citizen of India can ask a public authority for information it holds. You can file an RTI online through the central government RTI portal (rtionline.gov.in), or in writing to the Public Information Officer of the department concerned, usually with a small application fee. Ask for specific documents or the status of a file rather than general opinions. The authority should reply within 30 days in most cases, and if you are not satisfied you can file an appeal. Some state governments also run their own RTI portals.",
+    "sources": [{ "label": "RTI Online portal", "url": "https://rtionline.gov.in" }]
+  },
+  {
+    "id": "law-rte",
+    "module": "law",
+    "title": "Right to Education (free school education)",
+    "keywords": ["rte", "free education", "right to education", "school admission", "admission", "6 to 14", "private school"],
+    "answer": "The Right to Education Act, 2009 makes free and compulsory elementary education a legal right for children aged 6 to 14. Children in neighbourhood government schools cannot be charged tuition fees, and private unaided schools must reserve a share of seats for children from disadvantaged and weaker sections. Seat percentages, admission process and documents can vary by state, so check with your district education office or the state education department.",
+    "sources": [{ "label": "Ministry of Education", "url": "https://www.education.gov.in" }]
+  },
+  {
+    "id": "law-consumer",
+    "module": "law",
+    "title": "Consumer complaints",
+    "keywords": ["consumer", "refund", "defective", "defect", "overcharged", "cheated", "complaint", "warranty", "unfair trade"],
+    "answer": "For a defective product, poor service or an unfair trade practice, start by complaining in writing to the seller or company, and keep bills, receipts, warranty cards, screenshots and emails as proof. If the issue is not resolved, contact the National Consumer Helpline on 1915, which can help with mediation. For a formal complaint you can approach the District Consumer Disputes Redressal Commission, which handles claims up to limits set by law. The limits and fees can change, so check the current rules before filing.",
+    "sources": [{ "label": "National Consumer Helpline", "url": "https://consumerhelpline.gov.in" }]
+  },
+  {
+    "id": "law-cyber-fraud",
+    "module": "law",
+    "title": "Online fraud and cybercrime",
+    "keywords": ["cyber", "online fraud", "scam", "upi", "hacked", "phishing", "money lost", "otp", "bank fraud", "cheated online"],
+    "answer": "If you lose money in an online fraud, report it as quickly as possible. Call the cyber crime helpline on 1930 and file a complaint at cybercrime.gov.in. Quick reporting improves the chance that money can be frozen or recovered. Also inform your bank immediately, block your cards or UPI access if needed, and keep screenshots, transaction IDs and messages. Never share your OTP, PIN or passwords with anyone, even someone who claims to be from a bank.",
+    "sources": [{ "label": "National Cyber Crime Reporting Portal", "url": "https://cybercrime.gov.in" }]
+  },
+  {
+    "id": "law-emergency-help",
+    "module": "law",
+    "title": "Emergency help and free legal aid",
+    "keywords": ["emergency", "danger", "threat", "police", "harassment", "women", "domestic violence", "abuse", "unsafe", "legal aid", "free lawyer"],
+    "answer": "In an immediate emergency, call 112, the single emergency number in India. For women facing harassment, violence or an unsafe situation, the Women Helpline is 181. If you face threats or domestic violence, you can go to the nearest police station, and you are entitled to a free copy of the FIR when one is registered. Keep records such as messages or photos. For free legal help, contact the National Legal Services Authority (NALSA) or the District Legal Services Authority in your area.",
+    "sources": [
+      { "label": "NALSA", "url": "https://nalsa.gov.in" },
+      { "label": "Emergency services (112)", "url": "https://112.gov.in" }
+    ]
+  },
+  {
+    "id": "career-resume",
+    "module": "career",
+    "title": "Fresher resume",
+    "keywords": ["resume", "cv", "fresher", "format", "portfolio", "job application"],
+    "answer": "A fresher resume should fit on one page and include your contact details, links to your GitHub and LinkedIn profiles, education with your CGPA, projects, technical skills grouped by category, and any certifications. For each project, write the problem it solves, the technologies used and your specific contribution, and include a live link where possible. Only list skills you can explain confidently in an interview. Tailor the skills and project order to each job description, and keep the formatting simple so applicant tracking systems can read it.",
+    "sources": []
+  },
+  {
+    "id": "career-interview",
+    "module": "career",
+    "title": "Interview preparation",
+    "keywords": ["interview", "interviews", "hr round", "technical round", "prepare", "preparation", "mock"],
+    "answer": "For technical rounds, revise the core subjects of your degree, data structures and algorithms, and be ready to explain every project on your resume in depth, including your design choices and what you would improve. For HR rounds, prepare short examples that show teamwork, handling conflict, learning from a mistake and meeting a deadline. Research the company's products before the interview, and practise by speaking your answers aloud to a friend or on a mock interview platform.",
+    "sources": []
+  },
+  {
+    "id": "career-ai-roadmap",
+    "module": "career",
+    "title": "AI and ML learning path",
+    "keywords": ["ai", "ml", "machine learning", "deep learning", "data science", "roadmap", "learn ai", "artificial intelligence", "nlp", "computer vision"],
+    "answer": "A practical path for a fresher is Python and basic statistics first, then pandas, NumPy and scikit-learn for classical machine learning. Next, build two or three end-to-end projects that include data cleaning, model evaluation and a simple deployed demo. After that, learn deep learning with PyTorch or TensorFlow for image and text projects, and finally basic MLOps such as version control, experiment tracking and serving a model as an API. Keep a GitHub repository with a clear README for every project.",
+    "sources": [{ "label": "Kaggle Learn", "url": "https://www.kaggle.com/learn" }]
+  },
+  {
+    "id": "career-fullstack",
+    "module": "career",
+    "title": "Full-stack web development path",
+    "keywords": ["full stack", "full-stack", "fullstack", "web development", "react", "next.js", "nextjs", "backend", "frontend", "web app"],
+    "answer": "For full-stack development, learn HTML, CSS and JavaScript first, then a frontend framework such as React or Next.js, and a backend approach such as Node.js with Express or Python with FastAPI. Learn how to work with a database such as PostgreSQL or MongoDB, user authentication and calling APIs. Then build one complete app, deploy it on a free hosting platform and put the code on GitHub. Recruiters value a few working, deployed projects more than a long list of certificates.",
+    "sources": [{ "label": "Next.js documentation", "url": "https://nextjs.org/docs" }]
+  },
+  {
+    "id": "career-free-resources",
+    "module": "career",
+    "title": "Free government-backed learning",
+    "keywords": ["free", "free course", "free courses", "free resources", "learn online", "nptel", "skill india", "certificate", "certification", "online course"],
+    "answer": "Several free and credible options exist. NPTEL offers university-level courses from IITs and IISc on its portal (nptel.ac.in), and most courses can be followed for free, with an optional paid exam for a certificate. Skill India Digital (skillindiadigital.gov.in) lists government-backed skill courses, many of them free, with certificates. For programming and AI, official documentation is an excellent free resource. Choose one course at a time and build a small project with what you learn.",
+    "sources": [
+      { "label": "NPTEL", "url": "https://nptel.ac.in" },
+      { "label": "Skill India Digital", "url": "https://skillindiadigital.gov.in" }
+    ]
+  }
+]

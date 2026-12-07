@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# environment (never commit real keys)
+.env
+.env.local
+.env*.local
+
+# misc
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.vercel
+next-env.d.ts
